@@ -5,15 +5,15 @@ An AI-powered precision agriculture and smart farm management platform that enab
 ## Screenshots
 
 ### AI Plant Disease Analyzer
-![AI Plant Disease Analyzer](Images/Screenshot 2026-12-03 140114.png)
+![AI Plant Disease Analyzer](Images/Screenshot-2026-12-03-140114.png)
 
 ### Live Farm Monitoring
-![Farm Monitoring](Images/Screenshot 2026-12-03 140154.png)
+![Farm Monitoring](Images/Screenshot-2026-12-03-140154.png)
 
 ### Weather Forecast & Scan History
 | Weather Forecast | Scan History |
 | :---: | :---: |
-| ![Weather Forecast](Images/Screenshot 2026-12-03 140305.png) | ![Scan History](Images/Screenshot 2026-12-03 140231.png) |
+| ![Weather Forecast](Images/Screenshot-2026-12-03-140305.png) | ![Scan History](Images/Screenshot-2026-12-03-140231.png) |
 
 
 ## Key Features
